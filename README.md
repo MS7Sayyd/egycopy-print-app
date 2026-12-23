@@ -4,4 +4,4 @@
 
 **تحميل أحدث نسخة:** من صفحة [Releases](../../releases/latest)
 
-الملف: `EgyCopyPrint-v1.1.0.apk`
+الملف: `EgyCopyPrint-v1.2.0.apk`
